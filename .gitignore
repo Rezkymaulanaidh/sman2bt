@@ -1,0 +1,69 @@
+# ==============================================================================
+#  WHITELIST .gitignore
+# ==============================================================================
+#  Repositori ini adalah LAPISAN PUBLIKASI / PORTOFOLIO saja.
+#  Kode sumber aplikasi TIDAK PERNAH di-push ke GitHub.
+#
+#  Cara kerja: abaikan SEMUA berkas di root, lalu izinkan hanya yang eksplisit.
+#  Konsekuensinya, `git add .` tidak akan pernah bisa memasukkan kode,
+#  kredensial, unggahan, cache, atau berkas hasil build ke dalam repo.
+#
+#  Menambah berkas publik baru? Tambahkan baris `!/namaberkas` di bawah.
+# ==============================================================================
+
+/*
+
+# --- Diizinkan (lapisan portofolio) ------------------------------------------
+!/.gitignore
+!/README.md
+!/PRD.md
+!/PRD(public).md
+!/LICENSE
+!/logo.png
+!/docs/
+!/screenshot/
+
+# --- Jaring pengaman tambahan ------------------------------------------------
+#  Seharusnya sudah tertutup oleh aturan `/*` di atas, tetapi tetap ditulis
+#  eksplisit agar tidak ada keraguan bila aturan whitelist diubah kelak.
+
+# Kode sumber aplikasi
+/htdocs/
+/app/
+/config/
+/database/
+/storage/
+/vendor/
+/node_modules/
+
+# Konfigurasi & rahasia
+.env
+.env.*
+config.php
+*.pepper
+*.key
+*.pem
+*.lock
+
+# Unggahan & cache
+/uploads/
+/storage/cache/
+*.sql
+*.sql.gz
+*.log
+*.bak
+*.zip
+
+# Berkas sistem & editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# Hasil build & dependensi
+/dist/
+/build/
+composer.lock
+package-lock.json
