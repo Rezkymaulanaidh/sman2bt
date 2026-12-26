@@ -22,6 +22,7 @@
 !/logo.png
 !/docs/
 !/screenshot/
+!/REPO-RULES.md
 
 # --- Jaring pengaman tambahan ------------------------------------------------
 #  Seharusnya sudah tertutup oleh aturan `/*` di atas, tetapi tetap ditulis
